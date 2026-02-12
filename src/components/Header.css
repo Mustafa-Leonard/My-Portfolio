@@ -28,20 +28,15 @@
 .logo-name {
     font-size: var(--font-size-lg);
     font-weight: var(--font-weight-bold);
-    background: linear-gradient(to right, #84cc16, #f97316);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
-    /* Fallback */
+    color: var(--color-text-primary);
 }
 
 .logo-title {
-    font-size: var(--font-size-sm);
+    font-size: 0.8rem;
     font-weight: var(--font-weight-medium);
-    color: var(--color-text-secondary);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+    color: var(--color-primary-light);
+    text-transform: none;
+    letter-spacing: 0.15em;
 }
 
 .nav {

@@ -21,12 +21,7 @@
 .footer-title {
     font-size: var(--font-size-xl);
     font-weight: var(--font-weight-bold);
-    background: linear-gradient(to right, #84cc16, #f97316);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
-    /* Fallback */
+    color: var(--color-text-tertiary);
     margin-bottom: var(--space-2);
 }
 

@@ -22,7 +22,7 @@ function Header() {
                             Home
                         </Link>
                         <Link to="/projects" className={`nav-link ${isActive('/projects')}`}>
-                            Projects
+                            Case Studies
                         </Link>
                         <Link to="/about" className={`nav-link ${isActive('/about')}`}>
                             About

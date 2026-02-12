@@ -60,7 +60,7 @@ function Projects() {
         <div className="projects-page">
             <section className="projects-hero">
                 <div className="container">
-                    <h1 className="page-title">Projects</h1>
+                    <h1 className="page-title">Case Studies</h1>
                     <p className="page-description">
                         Real-world applications demonstrating frontend engineering expertise in
                         multi-role systems, dashboards, and data-driven interfaces.
@@ -113,7 +113,7 @@ function Projects() {
                                     </div>
 
                                     <Link to={`/projects/${project.id}`} className="btn btn-primary">
-                                        View Project Details →
+                                        View Case Study →
                                     </Link>
                                 </div>
                             </div>

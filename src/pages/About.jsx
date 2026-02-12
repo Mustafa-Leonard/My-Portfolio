@@ -59,15 +59,18 @@ function About() {
                         <div className="about-content">
                             <p className="about-text">
                                 I'm Leonard Lewa, a frontend engineer specializing in <strong>dashboards,
-                                    multi-role systems, and civic/institutional platforms</strong>. My work focuses
-                                on applications where architecture matters—systems with role-based access,
-                                real-time data, and complex user workflows.
+                                    multi-role systems, and civic/institutional platforms</strong>. I focus on creating robust frontend architectures
+                                where role-based routing, real-time data integration, and intuitive user experiences are critical.
                             </p>
                             <p className="about-text">
+                                My approach to development is centered on building complex, multi-role applications for institutional platforms.
                                 I've built voting systems for county governments, infrastructure reporting
                                 platforms for public agencies, and e-commerce solutions with real-time inventory.
-                                These aren't just UI projects—they require thoughtful routing structures,
-                                proper error handling, and reliable API integration.
+                            </p>
+                            <p className="about-text">
+                                These projects go beyond standard UI work—they require thoughtful routing structures,
+                                proper error handling, secure authentication flows, and reliable API integration to handle
+                                sensitive data and complex user workflows.
                             </p>
                         </div>
                     </div>

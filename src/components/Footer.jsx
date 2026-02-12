@@ -19,7 +19,7 @@ function Footer() {
                         <h4 className="footer-heading">Quick Links</h4>
                         <div className="footer-links">
                             <a href="/" className="footer-link">Home</a>
-                            <a href="/projects" className="footer-link">Projects</a>
+                            <a href="/projects" className="footer-link">Case Studies</a>
                             <a href="/about" className="footer-link">About</a>
                             <a href="/contact" className="footer-link">Contact</a>
                         </div>
@@ -56,7 +56,7 @@ function Footer() {
 
                 <div className="footer-bottom">
                     <p className="footer-copyright">
-                        © {currentYear} Leonard Lewa. All rights reserved.
+                        © Leonard Lewa-2026
                     </p>
                 </div>
             </div>

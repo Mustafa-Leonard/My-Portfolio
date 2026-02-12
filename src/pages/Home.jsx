@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import MockDashboard from '../components/MockDashboard';
 import './Home.css';
 
 function Home() {
@@ -37,26 +38,30 @@ function Home() {
             {/* Hero Section */}
             <section className="hero">
                 <div className="container">
-                    <div className="hero-content">
-                        <div className="hero-badge">
-                            <span className="badge badge-primary">Available for opportunities</span>
+                    <div className="hero-grid">
+                        <div className="hero-content">
+                            <div className="hero-badge">
+                                <span className="badge badge-primary">Frontend Engineer Specializing in Dashboards</span>
+                            </div>
+                            <h1 className="hero-title">
+                                Building Robust
+                                <span className="hero-highlight"> Systems & Interfaces</span>
+                            </h1>
+                            <p className="hero-description">
+                                I create complex, data-driven applications with role-based logic
+                                and real-time integration for institutional platforms.
+                            </p>
+                            <div className="hero-actions">
+                                <Link to="/projects" className="btn btn-primary">
+                                    Case Studies
+                                </Link>
+                                <Link to="/contact" className="btn btn-secondary">
+                                    Get in Touch
+                                </Link>
+                            </div>
                         </div>
-                        <h1 className="hero-title">
-                            Frontend Engineer Building
-                            <span className="hero-highlight"> Data-Driven Dashboards</span>
-                        </h1>
-                        <p className="hero-description">
-                            I specialize in building complex, multi-role systems for civic and institutional platforms.
-                            My focus is on creating robust frontend architectures with role-based routing,
-                            real-time data integration, and intuitive user experiences.
-                        </p>
-                        <div className="hero-actions">
-                            <Link to="/projects" className="btn btn-primary">
-                                View Projects
-                            </Link>
-                            <Link to="/contact" className="btn btn-secondary">
-                                Get in Touch
-                            </Link>
+                        <div className="hero-visual">
+                            <MockDashboard />
                         </div>
                     </div>
                 </div>
@@ -107,9 +112,9 @@ function Home() {
             <section className="section featured-projects">
                 <div className="container">
                     <div className="section-header">
-                        <h2 className="section-title">Featured Projects</h2>
+                        <h2 className="section-title">Featured Case Studies</h2>
                         <Link to="/projects" className="section-link">
-                            View all projects →
+                            View all Case Studies →
                         </Link>
                     </div>
 
