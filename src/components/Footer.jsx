@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import './Footer.css';
 
 function Footer() {
@@ -10,23 +11,23 @@ function Footer() {
                     <div className="footer-section">
                         <h3 className="footer-title">Leonard Lewa</h3>
                         <p className="footer-description">
-                            Frontend Engineer specializing in dashboards, multi-role systems,
-                            and civic/institutional platforms.
+                            Frontend Developer building modern web interfaces and robust 
+                            institutional systems with a focus on UX and architecture.
                         </p>
                     </div>
 
                     <div className="footer-section">
-                        <h4 className="footer-heading">Quick Links</h4>
+                        <h4 className="footer-heading">Navigation</h4>
                         <div className="footer-links">
-                            <a href="/" className="footer-link">Home</a>
-                            <a href="/projects" className="footer-link">Case Studies</a>
-                            <a href="/about" className="footer-link">About</a>
-                            <a href="/contact" className="footer-link">Contact</a>
+                            <Link to="/" className="footer-link">Home</Link>
+                            <Link to="/projects" className="footer-link">Projects</Link>
+                            <Link to="/about" className="footer-link">About</Link>
+                            <Link to="/contact" className="footer-link">Contact</Link>
                         </div>
                     </div>
 
                     <div className="footer-section">
-                        <h4 className="footer-heading">Connect</h4>
+                        <h4 className="footer-heading">Social</h4>
                         <div className="footer-links">
                             <a
                                 href="https://github.com/Mustafa-Leonard"
@@ -37,12 +38,6 @@ function Footer() {
                                 GitHub
                             </a>
                             <a
-                                href="mailto:leonardlewa372@gmail.com"
-                                className="footer-link"
-                            >
-                                Email
-                            </a>
-                            <a
                                 href="https://linkedin.com/in/leonardlewa"
                                 target="_blank"
                                 rel="noopener noreferrer"
@@ -50,13 +45,19 @@ function Footer() {
                             >
                                 LinkedIn
                             </a>
+                            <a
+                                href="mailto:leonardlewa372@gmail.com"
+                                className="footer-link"
+                            >
+                                Email
+                            </a>
                         </div>
                     </div>
                 </div>
 
                 <div className="footer-bottom">
                     <p className="footer-copyright">
-                        © Leonard Lewa-2026
+                        © {currentYear} Leonard Lewa. All rights reserved.
                     </p>
                 </div>
             </div>

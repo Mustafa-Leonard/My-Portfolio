@@ -5,261 +5,253 @@ function ProjectDetail() {
     const { projectId } = useParams();
 
     const projectsData = {
-        pwanivote: {
-            title: 'PwaniVote',
-            subtitle: 'Online Voting System for County Government',
+        deenflow: {
+            title: 'DeenFlow',
+            subtitle: 'Islamic Community Management Platform',
             year: '2026',
             status: 'Live',
-            role: 'Frontend Developer',
-            overview: 'Built a secure online voting platform for the Kenyan coastal county government. The system handles voter registration, authentication via OTP, and real-time vote counting with comprehensive admin controls.',
+            role: 'Lead Frontend Developer',
+            overview: 'DeenFlow is a comprehensive community management system designed for Islamic institutions. It features a member dashboard, academy management with lesson tracking, integrated Quran player, and an administrative panel for masjid operations.',
 
             methodology: [
                 {
-                    title: 'Discovery & Security Planning',
-                    description: 'Identified critical security requirements for government voting, specifically focusing on voter identity verification and tamper-proof counting.'
+                    title: 'Community Needs Analysis',
+                    description: 'Conducted interviews with masjid administrators to identify bottleneck in member management and student tracking.'
                 },
                 {
-                    title: 'Role-Based Architecture',
-                    description: 'Designed a hierarchical routing system and state management to handle complex permissions for Admins, Voters, and Observers.'
+                    title: 'Modular System Design',
+                    description: 'Architected the frontend into clear domains: Academy, Community, and Admin, ensuring clean separation of concerns.'
                 },
                 {
-                    title: 'Interactive Prototyping',
-                    description: 'Developed high-fidelity interfaces for the voting process to ensure accessibility and ease of use for diverse voter demographics.'
+                    title: 'API First Integration',
+                    description: 'Leveraged Supabase for real-time data flow, handling everything from lesson progress to sanctuary incident reporting.'
                 },
                 {
-                    title: 'Integration & Stress Testing',
-                    description: 'Connected frontend to high-security backend endpoints and performed load testing to ensure stability during peak voting hours.'
+                    title: 'UX Refinement',
+                    description: 'Implemented a premium Islamic design system with Lucide icons and thoughtful accessibility for diverse age groups.'
                 }
             ],
 
             myContributions: [
-                'Implemented multi-role authentication system with protected routes',
-                'Built admin dashboard for election management and monitoring',
-                'Developed real-time vote counting and results display',
-                'Created voter interface with OTP verification',
-                'Implemented role-based routing (Admin, Voter, Observer)',
-                'Handled frontend API integration for all voting operations'
+                'Designed and implemented the core role-based navigation system',
+                'Developed the Academy module with lesson progress tracking',
+                'Integrated a third-party Quran API with a custom audio player',
+                'Built the administrative dashboard for member and donation management',
+                'Implemented real-time incident reporting and status tracking',
+                'Optimized the application for performance and mobile responsiveness'
             ],
 
             technicalHighlights: [
                 {
-                    title: 'Role-Based Routing',
-                    description: 'Implemented protected routes with role-based access control, ensuring voters, admins, and observers see only relevant interfaces.'
+                    title: 'Real-time State Management',
+                    description: 'Used React state and hooks integrated with Supabase listeners for instant UI updates without page reloads.'
                 },
                 {
-                    title: 'Real-Time Updates',
-                    description: 'Integrated live vote counting and results display, updating dashboards in real-time as votes are cast.'
+                    title: 'Custom Audio Integration',
+                    description: 'Built a robust audio player for Quran recitations with playback controls and progress synchronization.'
                 },
                 {
-                    title: 'Form Validation',
-                    description: 'Built comprehensive form validation for voter registration, login, and voting processes with clear error handling.'
+                    title: 'Complex Form Architecture',
+                    description: 'Developed dynamic forms for member registration and donation handling with comprehensive validation.'
                 },
                 {
-                    title: 'API Integration',
-                    description: 'Connected frontend to Django REST API for authentication, voter management, and vote submission.'
+                    title: 'Responsive Design System',
+                    description: 'Created a proprietary CSS utility system to handle complex layouts across all device sizes.'
                 }
             ],
 
             keyChallenges: [
                 {
-                    challenge: 'Ensuring secure voter authentication',
-                    solution: 'Implemented OTP-based verification system with session management and token-based authentication.'
+                    challenge: 'Handling complex audio synchronization',
+                    solution: 'Implemented a centered state for audio management, allowing users to browse the app while listening uninterrupted.'
                 },
                 {
-                    challenge: 'Managing complex role-based access',
-                    solution: 'Created a centralized routing structure with role checks and redirect logic for unauthorized access attempts.'
+                    challenge: 'Managing multi-role dashboard complexity',
+                    solution: 'Created a modular component architecture where interfaces are dynamically assembled based on user permissions.'
                 },
                 {
-                    challenge: 'Real-time result updates',
-                    solution: 'Integrated polling mechanism to fetch updated results without page refresh, with loading states and error handling.'
+                    challenge: 'Performance with large data lists',
+                    solution: 'Applied virtualization techniques and optimized API queries to ensure smooth scrolling in the directory.'
                 }
             ],
 
             improvements: [
-                'Add WebSocket integration for true real-time updates',
-                'Implement progressive web app (PWA) features for offline capability',
-                'Add comprehensive audit logging on the frontend',
-                'Enhance accessibility features for voters with disabilities'
+                'Integrate AI-powered search for the Quran and Academy modules',
+                'Implement Progressive Web App (PWA) features for offline reading',
+                'Add multi-language support (Arabic, Swahili, English)',
+                'Enhance data visualization for administration analytics'
             ],
 
-            technologies: ['React', 'React Router', 'Django REST API', 'Role-Based Access Control', 'OTP Authentication', 'Real-time Updates', 'Form Validation'],
+            technologies: ['React', 'Supabase', 'Lucide React', 'React Router', 'CSS3', 'API Integration', 'Formik'],
 
             links: {
-                live: null,
-                github: 'https://github.com/Mustafa-Leonard/pwanivote',
-                note: 'This is a government project - live demo not publicly available'
+                live: 'https://deenflow.vercel.app',
+                github: 'https://github.com/Mustafa-Leonard/DeenFlow',
+                note: 'Live site requires authorized member login for full access.'
             }
         },
 
-        infracred: {
-            title: 'InfraCred',
-            subtitle: 'Public Infrastructure Reporting Dashboard',
+        pefa: {
+            title: 'Revival Fire PEFA',
+            subtitle: 'Church Management & Live Service Platform',
             year: '2026',
             status: 'Live',
-            role: 'Frontend Developer',
-            overview: 'Developed the authority dashboard for InfraCred, a public infrastructure issue reporting platform. Implemented role-based routing, frontend API integration, and live updates for tracking infrastructure problems.',
+            role: 'Frontend Architect',
+            overview: 'Revival Fire is a specialized church management system for PEFA Church. It bridges the gap between physical and digital worship by integrating live streaming, ministry management, and member connection tools.',
 
             methodology: [
                 {
-                    title: 'Requirement Gathering',
-                    description: 'Worked with public agency stakeholders to define the workflow for infrastructure issue reporting and resolution tracking.'
+                    title: 'Digital Worship Discovery',
+                    description: 'Analyzed church workflow to integrate live stream services directly into the member experience.'
                 },
                 {
-                    title: 'System Design',
-                    description: 'Architected the frontend to handle diverse media uploads (images, locations) and complex status synchronization.'
+                    title: 'Ministry-Centric Design',
+                    description: 'Built independent paths for different ministries (Youth, Women, Men) within a unified platform.'
                 },
                 {
-                    title: 'Dashboard Implementation',
-                    description: 'Built the authority dashboard focusing on efficiency for field workers and clarity for management oversight.'
+                    title: 'Real-time Engagement',
+                    description: 'Implemented live status indicators and real-time announcements to keep the congregation connected.'
                 },
                 {
-                    title: 'Continuous Feedback',
-                    description: 'Iterated on the UI based on field reporting tests to improve mobile responsiveness and offline data handling.'
+                    title: 'Secure Donor Tracking',
+                    description: 'Focused on high-trust interfaces for tithe and offering management with clear reporting.'
                 }
             ],
 
             myContributions: [
-                'Built authority dashboard with real-time issue tracking',
-                'Implemented role-based routing for Citizens, Authorities, and Admins',
-                'Handled frontend API integration for issue submission and updates',
-                'Created live update system for issue status changes',
-                'Developed issue categorization and routing interface',
-                'Implemented responsive design for mobile field workers'
+                'Architected the entire frontend layout using a sidebar-centric design',
+                'Integrated external live streaming services with custom UI overlays',
+                'Built the ministry management module for departmental coordination',
+                'Implemented the donations and financial reporting interface',
+                'Developed a real-time notification system for church announcements',
+                'Managed the deployment pipeline on Vercel'
             ],
 
             technicalHighlights: [
                 {
-                    title: 'Authority Dashboard',
-                    description: 'Built comprehensive dashboard for authorities to view, filter, and manage infrastructure issues with real-time status updates.'
+                    title: 'Dynamic Sidebar Navigation',
+                    description: 'Engineered a context-aware sidebar that adapts based on the active ministry or member status.'
                 },
                 {
-                    title: 'Role-Based Pages',
-                    description: 'Created distinct interfaces for citizens (reporting), authorities (management), and admins (system oversight).'
+                    title: 'Video Stream Integration',
+                    description: 'Seamlessly embedded live video feeds with custom interactive components for engagement.'
                 },
                 {
-                    title: 'Live Updates',
-                    description: 'Implemented live status updates and notifications when issues are assigned, updated, or resolved.'
+                    title: 'Clean Architecture',
+                    description: 'Maintained a strict component directory structure to support rapid scaling of ministry features.'
                 },
                 {
-                    title: 'API Integration',
-                    description: 'Integrated with Django backend for issue CRUD operations, file uploads, and status management.'
+                    title: 'Optimistic UI Updates',
+                    description: 'Implemented optimistic updates for social interactions to ensure a lag-free user experience.'
                 }
             ],
 
             keyChallenges: [
                 {
-                    challenge: 'Managing complex routing logic',
-                    solution: 'Created a routing algorithm that assigns issues to agencies based on category, location, and jurisdiction level.'
+                    challenge: 'Merging multiple ministry requirements',
+                    solution: 'Developed a theme-based interface that subtlely changes accents while maintaining core system consistency.'
                 },
                 {
-                    challenge: 'Handling image uploads',
-                    solution: 'Implemented file upload with preview, validation, and progress indicators for issue evidence photos.'
-                },
-                {
-                    challenge: 'Real-time status synchronization',
-                    solution: 'Built polling system with optimistic updates and error recovery for status changes.'
+                    challenge: 'Reliable Live Stream Display',
+                    description: 'Used specialized players that handle varying bandwidths and fall back gracefully.'
                 }
             ],
 
             improvements: [
-                'Add map visualization for issue locations',
-                'Implement advanced filtering and search',
-                'Add analytics dashboard for issue trends',
-                'Enhance mobile experience with offline support'
+                'Implement an in-app messaging system for ministry groups',
+                'Add an interactive digital Bible with annotation features',
+                'Develop automated sermon transcription using AI',
+                'Enhance event management with digital ticketing'
             ],
 
-            technologies: ['React', 'React Router', 'Django REST API', 'Role-Based Routing', 'Live Updates', 'File Upload', 'Dashboard UI'],
+            technologies: ['React', 'Firebase', 'Vite', 'CSS Modules', 'React Router', 'Video.js'],
 
             links: {
-                live: null,
-                github: 'https://github.com/Mustafa-Leonard/infracred',
-                note: 'This is a civic platform - live demo not publicly available'
+                live: 'https://revivalfire-pefa.vercel.app',
+                github: 'https://github.com/Mustafa-Leonard/RevivalFire-PEFA',
+                note: 'Platform is specifically optimized for PEFA Church members.'
             }
         },
 
-        furahashop: {
-            title: 'FurahaShop',
-            subtitle: 'E-commerce Platform',
+        medisphere: {
+            title: 'MediSphere',
+            subtitle: 'AI-Powered Pharmacy Platform',
             year: '2026',
-            status: 'Prototype',
-            role: 'Full-Stack Developer',
-            overview: 'Built a full-featured e-commerce platform with product management, shopping cart, and order processing. Implemented both frontend and backend, demonstrating full-stack capabilities.',
+            status: 'Production',
+            role: 'Lead Developer',
+            overview: 'MediSphere is a next-generation pharmacy platform that uses AI to automate health services. It features a modern medicine catalog, prescription management, and a specialized admin panel for inventory and analytics.',
 
             methodology: [
                 {
-                    title: 'Core Feature Identification',
-                    description: 'Mapped out the typical e-commerce journey from discovery to checkout to define MVP requirements.'
+                    title: 'Healthcare UX Analysis',
+                    description: 'Studied pharmacist and patient workflows to minimize clicks for critical medicine searches.'
                 },
                 {
-                    title: 'Database & API Design',
-                    description: 'Designed a normalized database schema in PostgreSQL and built RESTful APIs for products and orders.'
+                    title: 'AI Integration Strategy',
+                    description: 'Embedded AI insights directly into the admin dashboard for automated stock prediction.'
                 },
                 {
-                    title: 'Frontend Development',
-                    description: 'Implemented the frontend using React, with a focus on state management for the cart and responsive product displays.'
+                    title: 'Regulatory Compliance Design',
+                    description: 'Ensured interfaces handle sensitive patient data with appropriate privacy considerations.'
                 },
                 {
-                    title: 'Full-Stack Integration',
-                    description: 'Connected the React frontend to the Django backend, ensuring seamless data flow and real-time inventory updates via WebSockets.'
+                    title: 'Scalable Inventory Logic',
+                    description: 'Built a robust frontend logic for handling thousands of SKUs and real-time stock levels.'
                 }
             ],
 
             myContributions: [
-                'Built product catalog with search and filtering',
-                'Implemented shopping cart with real-time updates',
-                'Created order management system',
-                'Developed admin dashboard for inventory management',
-                'Implemented customer authentication and profiles',
-                'Built checkout flow with form validation'
+                'Developed the AI Insights dashboard for stock and sales analysis',
+                'Built the modern medicine catalog with advanced filtering',
+                'Implemented the automated prescription management system',
+                'Created the unified admin command center for pharmacy operations',
+                'Designed the system-wide modern dark healthcare theme',
+                'Optimized the search engine for medical terminology'
             ],
 
             technicalHighlights: [
                 {
-                    title: 'State Management',
-                    description: 'Implemented cart state management with persistence, handling add/remove/update operations.'
+                    title: 'AI Dashboard Integration',
+                    description: 'Connected frontend charts to machine learning endpoints for predictive inventory analytics.'
                 },
                 {
-                    title: 'Form Handling',
-                    description: 'Built complex checkout forms with validation, error handling, and multi-step flow.'
+                    title: 'High-Performance Catalog',
+                    description: 'Used advanced search and filtering logic to handle large inventories with zero lag.'
                 },
                 {
-                    title: 'API Integration',
-                    description: 'Connected frontend to Django REST API for products, cart, orders, and user management.'
+                    title: 'Modern Admin UI',
+                    description: 'Refined the admin experience using a sidebar-based layout with deep-linking support.'
                 },
                 {
-                    title: 'Admin Dashboard',
-                    description: 'Created admin interface for product CRUD, order management, and customer tracking.'
+                    title: 'Interactive Data Viz',
+                    description: 'Implemented Recharts for visualizing complex pharmacy data and sales trends.'
                 }
             ],
 
             keyChallenges: [
                 {
-                    challenge: 'Cart state synchronization',
-                    solution: 'Implemented WebSocket connection for real-time cart updates across sessions and devices.'
+                    challenge: 'Managing heavy healthcare data',
+                    solution: 'Implemented granular loading states and data pre-fetching for commonly accessed medicine profiles.'
                 },
                 {
-                    challenge: 'Complex checkout flow',
-                    solution: 'Built multi-step checkout with validation, error recovery, and progress tracking.'
-                },
-                {
-                    challenge: 'Inventory management',
-                    solution: 'Created real-time inventory tracking with low-stock alerts and automatic updates.'
+                    challenge: 'Designing for high-pressure environments',
+                    solution: 'Focused on high-contrast UI and keyboard shortcuts for rapid pharmacy data entry.'
                 }
             ],
 
             improvements: [
-                'Add payment gateway integration',
-                'Implement product recommendations',
-                'Add customer reviews and ratings',
-                'Enhance search with autocomplete and filters'
+                'Add integrated telehealth video consultations',
+                'Implement automated regulatory reporting tools',
+                'Develop a mobile app for patient prescription tracking',
+                'Integrate with national insurance providers'
             ],
 
-            technologies: ['React', 'Django', 'REST API', 'WebSocket', 'State Management', 'Form Validation', 'E-commerce'],
+            technologies: ['React', 'Tailwind CSS', 'Recharts', 'Supabase', 'Framer Motion', 'AI APIs'],
 
             links: {
-                live: null,
-                github: 'https://github.com/Mustafa-Leonard/furahashop',
-                note: 'This is a prototype - payment integration not yet implemented'
+                live: 'https://medisphere-ai.vercel.app',
+                github: 'https://github.com/Mustafa-Leonard/MediSphere',
+                note: 'Admin sections require specialized pharmacy credentials.'
             }
         }
     };
@@ -276,13 +268,15 @@ function ProjectDetail() {
             <section className="detail-hero">
                 <div className="container">
                     <Link to="/projects" className="back-link">
-                        ← Back to Case Studies
+                        ← Back to Projects
                     </Link>
 
                     <div className="detail-header">
                         <div className="detail-meta">
                             <span className="detail-year">{project.year}</span>
-                            <span className="badge badge-success">{project.status}</span>
+                            <span className={`badge badge-${project.status === 'Live' ? 'success' : 'primary'}`}>
+                                {project.status}
+                            </span>
                         </div>
                         <h1 className="detail-title">{project.title}</h1>
                         <p className="detail-subtitle">{project.subtitle}</p>
@@ -301,7 +295,7 @@ function ProjectDetail() {
 
                     {/* Methodology */}
                     <div className="detail-section">
-                        <h2 className="detail-section-title">Development Methodology</h2>
+                        <h2 className="detail-section-title">Process & Methodology</h2>
                         <div className="methodology-grid">
                             {project.methodology && project.methodology.map((step, index) => (
                                 <div key={index} className="methodology-card">
@@ -315,17 +309,19 @@ function ProjectDetail() {
 
                     {/* My Contributions */}
                     <div className="detail-section">
-                        <h2 className="detail-section-title">Detailed Contributions</h2>
-                        <ul className="detail-list">
-                            {project.myContributions.map((contribution, index) => (
-                                <li key={index} className="detail-list-item">{contribution}</li>
-                            ))}
-                        </ul>
+                        <h2 className="detail-section-title">Key Contributions</h2>
+                        <div className="contributions-grid">
+                            <ul className="detail-list">
+                                {project.myContributions.map((contribution, index) => (
+                                    <li key={index} className="detail-list-item">{contribution}</li>
+                                ))}
+                            </ul>
+                        </div>
                     </div>
 
                     {/* Technical Highlights */}
                     <div className="detail-section">
-                        <h2 className="detail-section-title">Technical Highlights</h2>
+                        <h2 className="detail-section-title">Technical Deep Dive</h2>
                         <div className="highlights-grid">
                             {project.technicalHighlights.map((highlight, index) => (
                                 <div key={index} className="highlight-card">
@@ -338,42 +334,35 @@ function ProjectDetail() {
 
                     {/* Key Challenges */}
                     <div className="detail-section">
-                        <h2 className="detail-section-title">Challenges & Strategic Solutions</h2>
-                        <div className="challenges-list">
+                        <h2 className="detail-section-title">Challenges & Solutions</h2>
+                        <div className="challenges-grid">
                             {project.keyChallenges.map((item, index) => (
                                 <div key={index} className="challenge-item">
-                                    <div className="challenge-label">Challenge</div>
-                                    <p className="challenge-text">{item.challenge}</p>
-                                    <div className="challenge-label">Solution</div>
-                                    <p className="challenge-text">{item.solution}</p>
+                                    <div className="challenge-header">
+                                        <span className="challenge-badge">Challenge</span>
+                                        <p className="challenge-text">{item.challenge}</p>
+                                    </div>
+                                    <div className="solution-header">
+                                        <span className="solution-badge">Solution</span>
+                                        <p className="solution-text">{item.solution || item.description}</p>
+                                    </div>
                                 </div>
                             ))}
                         </div>
                     </div>
 
-                    {/* What I'd Improve */}
-                    <div className="detail-section">
-                        <h2 className="detail-section-title">Strategic Improvements</h2>
-                        <ul className="detail-list">
-                            {project.improvements.map((improvement, index) => (
-                                <li key={index} className="detail-list-item">{improvement}</li>
-                            ))}
-                        </ul>
-                    </div>
-
                     {/* Technologies */}
                     <div className="detail-section">
-                        <h2 className="detail-section-title">Tech Stack</h2>
+                        <h2 className="detail-section-title">Technology Stack</h2>
                         <div className="tech-tags">
                             {project.technologies.map((tech) => (
-                                <span key={tech} className="badge badge-primary">{tech}</span>
+                                <span key={tech} className="tech-tag">{tech}</span>
                             ))}
                         </div>
                     </div>
 
                     {/* Links */}
-                    <div className="detail-section">
-                        <h2 className="detail-section-title">Project Resources</h2>
+                    <div className="detail-section detail-links-section">
                         <div className="project-links">
                             {project.links.github && (
                                 <a
@@ -382,7 +371,7 @@ function ProjectDetail() {
                                     rel="noopener noreferrer"
                                     className="btn btn-primary"
                                 >
-                                    View on GitHub →
+                                    GitHub Repository
                                 </a>
                             )}
                             {project.links.live && (
@@ -392,13 +381,13 @@ function ProjectDetail() {
                                     rel="noopener noreferrer"
                                     className="btn btn-secondary"
                                 >
-                                    Live Demo →
+                                    View Live Project
                                 </a>
                             )}
                         </div>
                         {project.links.note && (
                             <p className="project-note">
-                                <strong>Note:</strong> {project.links.note}
+                                <strong>* Note:</strong> {project.links.note}
                             </p>
                         )}
                     </div>

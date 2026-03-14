@@ -4,54 +4,54 @@ import './Projects.css';
 function Projects() {
     const projects = [
         {
-            id: 'pwanivote',
-            title: 'PwaniVote',
-            subtitle: 'Online Voting System for County Government',
-            description: 'Secure online voting platform for the Kenyan coastal county government with voter registration, authentication, and real-time results.',
+            id: 'deenflow',
+            title: 'DeenFlow',
+            subtitle: 'Islamic Community Management Platform',
+            description: 'An Islamic community management platform with member dashboard, admin system, and Quran integration.',
             status: 'Live',
             year: '2026',
-            role: 'Frontend Developer',
-            technologies: ['React', 'React Router', 'Role-Based Access', 'Real-time Updates', 'Authentication', 'Form Validation'],
+            role: 'Frontend Lead',
+            technologies: ['React', 'Supabase', 'Quran API', 'Admin Dashboard', 'Tailwind', 'Responsive Design'],
             keyFeatures: [
-                'Multi-role system (Admin, Voter, Observer)',
-                'Protected routes with role-based access',
-                'Real-time vote counting and results',
-                'Secure voter authentication with OTP',
-                'Admin dashboard for election management'
+                'Multi-role system (Admin, Member, Faculty)',
+                'Integrated Quran player and reading system',
+                'Academy management with learning paths',
+                'Real-time community notifications',
+                'Customized Islamic-themed dashboard'
             ]
         },
         {
-            id: 'infracred',
-            title: 'InfraCred',
-            subtitle: 'Public Infrastructure Reporting Dashboard',
-            description: 'Authority dashboard for tracking and managing public infrastructure issues with role-based routing and live updates.',
+            id: 'pefa-church',
+            title: 'Revival Fire PEFA Church System',
+            subtitle: 'Church Management Platform',
+            description: 'A church management platform for Revival Fire PEFA Church with admin and member interfaces.',
             status: 'Live',
-            year: '2026',
-            role: 'Frontend Developer',
-            technologies: ['React', 'API Integration', 'Live Updates', 'Dashboard', 'Role-Based Routing', 'Form Handling'],
-            keyFeatures: [
-                'Authority dashboard with real-time updates',
-                'Role-based routing (Citizen, Authority, Admin)',
-                'Frontend API integration for issue tracking',
-                'Live status updates and notifications',
-                'Issue categorization and routing system'
-            ]
-        },
-        {
-            id: 'furahashop',
-            title: 'FurahaShop',
-            subtitle: 'E-commerce Platform',
-            description: 'Full-featured e-commerce platform with product management, shopping cart, and order processing capabilities.',
-            status: 'Prototype',
             year: '2026',
             role: 'Full-Stack Developer',
-            technologies: ['React', 'Django', 'REST API', 'State Management', 'Forms', 'WebSocket'],
+            technologies: ['React', 'Firebase', 'Role-Based Access', 'Data Visualization', 'Cloud Firestore', 'Analytics'],
             keyFeatures: [
-                'Product catalog with search and filtering',
-                'Shopping cart with real-time updates',
-                'Order management system',
-                'Admin dashboard for inventory',
-                'Customer and order tracking'
+                'Member database and attendance tracking',
+                'Ministry management and coordination',
+                'Donation tracking and financial reporting',
+                'Live stream integration',
+                'Admin dashboard for real-time insights'
+            ]
+        },
+        {
+            id: 'medisphere',
+            title: 'MediSphere',
+            subtitle: 'AI-Powered Pharmacy Platform',
+            description: 'An AI-powered pharmacy platform with medicine catalog, prescriptions, and automated health services.',
+            status: 'Prototype',
+            year: '2026',
+            role: 'Frontend Developer',
+            technologies: ['React', 'AI/ML Integration', 'Healthcare API', 'Inventory System', 'Real-time Analytics'],
+            keyFeatures: [
+                'AI-powered symptom checker and health guide',
+                'Comprehensive medicine catalog with prescriptions',
+                'Automated pharmacy inventory management',
+                'Customer health record tracking',
+                'Order and prescription processing system'
             ]
         }
     ];
@@ -60,10 +60,9 @@ function Projects() {
         <div className="projects-page">
             <section className="projects-hero">
                 <div className="container">
-                    <h1 className="page-title">Case Studies</h1>
+                    <h1 className="page-title">Projects</h1>
                     <p className="page-description">
-                        Real-world applications demonstrating frontend engineering expertise in
-                        multi-role systems, dashboards, and data-driven interfaces.
+                        Building modern web interfaces and complex systems for diverse community and institutional needs.
                     </p>
                 </div>
             </section>
@@ -76,7 +75,7 @@ function Projects() {
                                 <div className="project-item-header">
                                     <div className="project-item-meta">
                                         <span className="project-year">{project.year}</span>
-                                        <span className="project-status-badge badge badge-success">
+                                        <span className={`project-status-badge badge ${project.status === 'Live' ? 'badge-success' : 'badge-primary'}`}>
                                             {project.status}
                                         </span>
                                     </div>
@@ -113,7 +112,7 @@ function Projects() {
                                     </div>
 
                                     <Link to={`/projects/${project.id}`} className="btn btn-primary">
-                                        View Case Study →
+                                        View details →
                                     </Link>
                                 </div>
                             </div>

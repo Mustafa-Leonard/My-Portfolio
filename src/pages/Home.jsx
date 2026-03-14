@@ -1,35 +1,50 @@
 import { Link } from 'react-router-dom';
-import MockDashboard from '../components/MockDashboard';
 import './Home.css';
 
 function Home() {
+    const techIcons = [
+        { name: 'HTML', color: '#E34F26' },
+        { name: 'CSS', color: '#1572B6' },
+        { name: 'JavaScript', color: '#F7DF1E' },
+        { name: 'TypeScript', color: '#3178C6' },
+        { name: 'Python', color: '#3776AB' },
+        { name: 'React', color: '#61DAFB' },
+        { name: 'Vite', color: '#646CFF' }
+    ];
+
+    const sliderIcons = [
+        { name: 'HTML' }, { name: 'CSS' }, { name: 'JavaScript' }, { name: 'TypeScript' },
+        { name: 'Python' }, { name: 'React' }, { name: 'Vite' }, { name: 'Tailwind' },
+        { name: 'Git' }, { name: 'Firebase' }, { name: 'Supabase' }
+    ];
+
     const featuredProjects = [
         {
-            id: 'pwanivote',
-            title: 'PwaniVote',
-            subtitle: 'Online Voting System for County Government',
-            description: 'Built a secure online voting platform for the Kenyan coastal county government, handling voter registration, authentication, and real-time results.',
-            tags: ['React', 'Role-Based Access', 'Real-time Updates', 'Authentication'],
-            role: 'Frontend Developer',
-            impact: 'Enabled secure digital voting for 50,000+ registered voters'
+            id: 'deenflow',
+            title: 'DeenFlow',
+            subtitle: 'Islamic Community Management Platform',
+            description: 'An Islamic community management platform with member dashboard, admin system, and Quran integration.',
+            tags: ['React', 'Supabase', 'Quran API', 'Admin Dashboard'],
+            role: 'Frontend Lead',
+            impact: 'Integrated real-time community management and spiritual tools'
         },
         {
-            id: 'infracred',
-            title: 'InfraCred',
-            subtitle: 'Public Infrastructure Reporting Dashboard',
-            description: 'Developed the authority dashboard with role-based routing, frontend API integration, and live updates for infrastructure issue tracking.',
-            tags: ['React', 'Dashboard', 'API Integration', 'Live Updates'],
-            role: 'Frontend Developer',
-            impact: 'Streamlined infrastructure issue reporting and tracking'
-        },
-        {
-            id: 'furahashop',
-            title: 'FurahaShop',
-            subtitle: 'E-commerce Platform',
-            description: 'Built a full-featured e-commerce platform with product management, cart functionality, and order processing.',
-            tags: ['React', 'E-commerce', 'State Management', 'Forms'],
+            id: 'pefa-church',
+            title: 'Revival Fire PEFA Church System',
+            subtitle: 'Church Management Platform',
+            description: 'A church management platform for Revival Fire PEFA Church with admin and member interfaces.',
+            tags: ['React', 'Firebase', 'Role-Based Access', 'Data Visualization'],
             role: 'Full-Stack Developer',
-            impact: 'Complete shopping experience with real-time inventory'
+            impact: 'Enabled streamlined administrative workflows for church leadership'
+        },
+        {
+            id: 'medisphere',
+            title: 'MediSphere',
+            subtitle: 'AI-Powered Pharmacy Platform',
+            description: 'An AI-powered pharmacy platform with medicine catalog, prescriptions, and automated health services.',
+            tags: ['React', 'AI/ML', 'Healthcare', 'Inventory System'],
+            role: 'Frontend Developer',
+            impact: 'Automated health services and optimized medical cataloging'
         }
     ];
 
@@ -37,38 +52,107 @@ function Home() {
         <div className="home">
             {/* Hero Section */}
             <section className="hero">
-                <div className="container">
-                    <div className="hero-grid">
-                        <div className="hero-content">
-                            <div className="hero-badge">
-                                <span className="badge badge-primary">Frontend Engineer Specializing in Dashboards</span>
-                            </div>
-                            <h1 className="hero-title">
-                                Building Robust
-                                <span className="hero-highlight"> Systems & Interfaces</span>
-                            </h1>
-                            <p className="hero-description">
-                                I create complex, data-driven applications with role-based logic
-                                and real-time integration for institutional platforms.
-                            </p>
-                            <div className="hero-actions">
-                                <Link to="/projects" className="btn btn-primary">
-                                    Case Studies
-                                </Link>
-                                <Link to="/contact" className="btn btn-secondary">
-                                    Get in Touch
-                                </Link>
-                            </div>
+                <div className="floating-icons">
+                    {techIcons.map((icon, index) => (
+                        <div 
+                            key={index} 
+                            className={`floating-icon icon-${index}`}
+                            style={{ 
+                                left: `${Math.random() * 80 + 10}%`,
+                                top: `${Math.random() * 80 + 10}%`,
+                                animationDelay: `${index * 0.5}s`,
+                                animationDuration: `${6 + Math.random() * 4}s`
+                            }}
+                        >
+                            <span style={{ color: icon.color }}>{icon.name}</span>
                         </div>
-                        <div className="hero-visual">
-                            <MockDashboard />
+                    ))}
+                </div>
+                
+                <div className="container hero-container">
+                    <div className="hero-content-centered">
+                        <div className="hero-badge">
+                            <span className="badge badge-primary">Frontend Developer</span>
+                        </div>
+                        <h1 className="hero-title">
+                            Hi, I'm <span className="hero-highlight">Leonard</span>
+                        </h1>
+                        <p className="hero-description">
+                            Frontend Developer building modern web interfaces.
+                        </p>
+                        <div className="hero-actions">
+                            <Link to="/projects" className="btn btn-primary">
+                                View Projects
+                            </Link>
+                            <Link to="/contact" className="btn btn-secondary">
+                                Get in Touch
+                            </Link>
                         </div>
                     </div>
                 </div>
             </section>
 
+            {/* Tech Stack Slider */}
+            <section className="tech-stack-section">
+                <div className="container">
+                    <h2 className="section-title text-center mb-8">My Tech Stack</h2>
+                    <div className="tech-slider">
+                        <div className="tech-slider-track">
+                            {[...sliderIcons, ...sliderIcons].map((icon, index) => (
+                                <div key={index} className="tech-icon-item">
+                                    <span className="tech-icon-name">{icon.name}</span>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Featured Projects */}
+            <section className="section featured-projects">
+                <div className="container">
+                    <div className="section-header">
+                        <h2 className="section-title">Projects</h2>
+                        <Link to="/projects" className="section-link">
+                            View all projects →
+                        </Link>
+                    </div>
+
+                    <div className="projects-grid">
+                        {featuredProjects.map((project) => (
+                            <Link
+                                to={`/projects/${project.id}`}
+                                key={project.id}
+                                className="project-card"
+                            >
+                                <div className="project-header">
+                                    <div>
+                                        <h3 className="project-title">{project.title}</h3>
+                                        <p className="project-subtitle">{project.subtitle}</p>
+                                    </div>
+                                    <span className="project-arrow">→</span>
+                                </div>
+
+                                <p className="project-description">{project.description}</p>
+
+                                <div className="project-meta">
+                                    <span className="project-role">{project.role}</span>
+                                    <span className="project-impact">{project.impact}</span>
+                                </div>
+
+                                <div className="project-tags">
+                                    {project.tags.map((tag) => (
+                                        <span key={tag} className="badge">{tag}</span>
+                                    ))}
+                                </div>
+                            </Link>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
             {/* Expertise Section */}
-            <section className="section expertise">
+            <section className="section expertise secondary-bg">
                 <div className="container">
                     <h2 className="section-title">Core Expertise</h2>
                     <div className="expertise-grid">
@@ -104,49 +188,6 @@ function Home() {
                                 loading states, and form validation patterns.
                             </p>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* Featured Projects */}
-            <section className="section featured-projects">
-                <div className="container">
-                    <div className="section-header">
-                        <h2 className="section-title">Featured Case Studies</h2>
-                        <Link to="/projects" className="section-link">
-                            View all Case Studies →
-                        </Link>
-                    </div>
-
-                    <div className="projects-grid">
-                        {featuredProjects.map((project) => (
-                            <Link
-                                to={`/projects/${project.id}`}
-                                key={project.id}
-                                className="project-card"
-                            >
-                                <div className="project-header">
-                                    <div>
-                                        <h3 className="project-title">{project.title}</h3>
-                                        <p className="project-subtitle">{project.subtitle}</p>
-                                    </div>
-                                    <span className="project-arrow">→</span>
-                                </div>
-
-                                <p className="project-description">{project.description}</p>
-
-                                <div className="project-meta">
-                                    <span className="project-role">{project.role}</span>
-                                    <span className="project-impact">{project.impact}</span>
-                                </div>
-
-                                <div className="project-tags">
-                                    {project.tags.map((tag) => (
-                                        <span key={tag} className="badge">{tag}</span>
-                                    ))}
-                                </div>
-                            </Link>
-                        ))}
                     </div>
                 </div>
             </section>
